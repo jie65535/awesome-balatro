@@ -75,6 +75,7 @@ Collect all Balatro mods and tools, welcome to add!
 
 ## Tools
 
+- [Balatro Advisor](https://alejandroarielliliu-stack.github.io/balatro-advisor/) - Free 100% client-side shop, economy, and blind survival Monte Carlo simulator for Steam 1.0.1o (English/Español, no login or seed peeking). [Source](https://github.com/alejandroarielliliu-stack/balatro-advisor). by [@alejandroarielliliu-stack](https://github.com/alejandroarielliliu-stack)
 - [Balatro Calculator](https://efhiii.github.io/balatro-calculator/) - Calculate the best score for any Balatro hand. by [@Saffron](https://github.com/efhiii)
 - [Balatro HQ](https://balatrohq.com/) - Web tools for Balatro: a score calculator with side-by-side build comparison, a free seed analyzer with AI playstyle advice, and a seed vault that saves seeds with their build summary and notes. by [@o98k-ok](https://github.com/o98k-ok)
 - [BalatroLab](https://balatrolab.com/) - A bilingual (English/中文) Balatro database companion: 278 searchable cards, consumables, vouchers, decks, and poker hands with local media and source-reviewed relationships, plus a deterministic score calculator, joker synergy finder, unlock tracker, deck builder, and seed vault. by [@Max179](https://github.com/Max179)
