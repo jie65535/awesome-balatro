@@ -547,6 +547,7 @@ Collect all Balatro mods and tools, welcome to add!
 ### Miscellaneous
 
 - [#1 Victory Royale!](https://github.com/Muddieee/balatro_victory_royale) - On win screen, replaces the "YOU WIN!" text with "#1 VICTORY ROYALE!" and the default win music with fortnite default dance. by [@Muddie](https://github.com/Muddieee)
+- [Balatro Coop](https://github.com/Mau8283/balatro-coop) - Online co-op for 2 to 4 players: everyone has their own deck, Jokers and shop, and all scores add up against one shared blind. Steam invites and live spectating. by [@Mau8283](https://github.com/Mau8283)
 - [Cartomancer](https://github.com/stupxd/Cartomancer) - Improved deck view and joker management with stacking and scrolling, capped deck pile and scoring flames customization. Made for long endless runs and crazy modded runs. by [@stupxd](https://github.com/stupxd)
 - [Blueprint](https://github.com/stupxd/Blueprint) - Dynamically adjust Blueprint joker texture to the joker it is copying. by [@stupxd](https://github.com/stupxd) <img src="https://img.shields.io/badge/not%20mobile%20compatible-smods%20v1.0.0-lightgrey" align="center"><img src="https://img.shields.io/badge/patch%20in%20works-blueviolet" align="center">
 - [Solatro](https://github.com/bryanthaboi/solatro) - Turns the entire game into a game of Solitaire. by [@bryanthaboi](https://github.com/bryanthaboi)
